@@ -1,0 +1,19 @@
+{
+  "name": "js-loops-lab",
+  "version": "1.0.0",
+  "description": "JavaScript Loops Lab - Story-based exercises to master for, while, do...while, for...of, and nested loops",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": [
+    "javascript",
+    "loops",
+    "lab",
+    "education"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
